@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bash – Student IT Knowledge Base</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="back-link" href="../index.html">← Strona główna</a>
+    <p class="eyebrow">UKOS / TERMINAL</p>
+    <h1>Bash – podstawowe polecenia</h1>
+    <p class="lead">Ściąga do pracy z katalogami i plikami w terminalu Bash.</p>
+    <nav aria-label="Nawigacja"><a href="bash.html">Bash</a><a href="git.html">Git</a><a href="dotnet-cli.html">.NET CLI</a></nav>
+  </header>
+  <main>
+    <section>
+      <h2>Bezpieczna praca w terminalu</h2>
+      <ul>
+        <li>Sprawdź bieżący katalog poleceniem <code>pwd</code>.</li>
+        <li>Przed usuwaniem sprawdź nazwę i położenie pliku.</li>
+        <li>Używaj <code>rm</code> ostrożnie – polecenie usuwa pliki bez użycia kosza.</li>
+        <li>Ścieżki zawierające spacje ujmuj w cudzysłowy.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Tabela poleceń</h2>
+      <div class="table-scroll"><table class="command-table">
+        <caption>Podstawowe polecenia Bash</caption>
+        <thead><tr><th>Polecenie</th><th>Przykład</th><th>Opis</th></tr></thead>
+        <tbody>
+          <tr><td><code>pwd</code></td><td><code>pwd</code></td><td>Wyświetla bieżący katalog.</td></tr>
+          <tr><td><code>ls</code></td><td><code>ls -la</code></td><td>Wyświetla zawartość katalogu.</td></tr>
+          <tr><td><code>cd</code></td><td><code>cd Dokumenty</code></td><td>Zmienia bieżący katalog.</td></tr>
+          <tr><td><code>mkdir</code></td><td><code>mkdir projekt</code></td><td>Tworzy katalog.</td></tr>
+          <tr><td><code>touch</code></td><td><code>touch plik.txt</code></td><td>Tworzy pusty plik.</td></tr>
+          <tr><td><code>cp</code></td><td><code>cp a.txt b.txt</code></td><td>Kopiuje plik.</td></tr>
+          <tr><td><code>mv</code></td><td><code>mv a.txt b.txt</code></td><td>Przenosi lub zmienia nazwę pliku.</td></tr>
+          <tr><td><code>rm</code></td><td><code>rm plik.txt</code></td><td>Usuwa plik.</td></tr>
+          <tr><td><code>cat</code></td><td><code>cat plik.txt</code></td><td>Wyświetla zawartość pliku.</td></tr>
+          <tr><td><code>clear</code></td><td><code>clear</code></td><td>Czyści ekran terminala.</td></tr>
+        </tbody>
+      </table></div>
+      <p><a href="../docs/ukos/bash.md">Oryginalna notatka Markdown</a> · <a href="https://www.gnu.org/software/bash/manual/">GNU Bash Manual</a></p>
+    </section>
+  </main>
+  <footer><p>Materiały edukacyjne · Student IT Knowledge Base</p></footer>
+</body>
+</html>
