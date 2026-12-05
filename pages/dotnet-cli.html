@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>.NET CLI – Student IT Knowledge Base</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="back-link" href="../index.html">← Strona główna</a>
+    <p class="eyebrow">PRG1 / .NET</p>
+    <h1>.NET CLI – podstawowe polecenia</h1>
+    <p class="lead">Narzędzia wiersza poleceń do tworzenia, budowania i uruchamiania projektów .NET.</p>
+    <nav aria-label="Nawigacja"><a href="bash.html">Bash</a><a href="git.html">Git</a><a href="dotnet-cli.html">.NET CLI</a></nav>
+  </header>
+  <main>
+    <section>
+      <h2>Najważniejsze polecenia</h2>
+      <div class="table-scroll"><table class="command-table">
+        <caption>Podstawowe polecenia .NET CLI</caption>
+        <thead><tr><th>Polecenie</th><th>Opis</th></tr></thead>
+        <tbody>
+          <tr><td><code>dotnet --version</code></td><td>Wyświetla wersję SDK.</td></tr>
+          <tr><td><code>dotnet --list-sdks</code></td><td>Wyświetla zainstalowane SDK.</td></tr>
+          <tr><td><code>dotnet new list</code></td><td>Pokazuje dostępne szablony.</td></tr>
+          <tr><td><code>dotnet new console -n MojaAplikacja</code></td><td>Tworzy projekt konsolowy.</td></tr>
+          <tr><td><code>dotnet restore</code></td><td>Przywraca zależności projektu.</td></tr>
+          <tr><td><code>dotnet build</code></td><td>Kompiluje projekt.</td></tr>
+          <tr><td><code>dotnet run</code></td><td>Uruchamia projekt.</td></tr>
+          <tr><td><code>dotnet clean</code></td><td>Usuwa wyniki poprzednich kompilacji.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>Utworzenie i uruchomienie aplikacji</h2>
+      <pre><code>dotnet --version
+dotnet --list-sdks
+dotnet new list
+dotnet new console -n MojaAplikacja
+cd MojaAplikacja
+dotnet restore
+dotnet build
+dotnet run
+dotnet clean</code></pre>
+      <p><a href="../docs/prg1/dotnet-cli.md">Oryginalna notatka Markdown</a> · <a href="https://learn.microsoft.com/dotnet/core/tools/">Oficjalna dokumentacja .NET CLI</a></p>
+    </section>
+  </main>
+  <footer><p>Materiały edukacyjne · Student IT Knowledge Base</p></footer>
+</body>
+</html>
