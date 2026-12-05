@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git – Student IT Knowledge Base</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="back-link" href="../index.html">← Strona główna</a>
+    <p class="eyebrow">WARP / KONTROLA WERSJI</p>
+    <h1>Git – podstawowe polecenia</h1>
+    <p class="lead">Najważniejsze komendy do pracy z repozytorium i współpracy przez GitHub.</p>
+    <nav aria-label="Nawigacja"><a href="bash.html">Bash</a><a href="git.html">Git</a><a href="dotnet-cli.html">.NET CLI</a></nav>
+  </header>
+  <main>
+    <section>
+      <h2>Typowy przebieg pracy</h2>
+      <ol>
+        <li>Synchronizacja repozytorium.</li><li>Utworzenie i przełączenie na branch.</li>
+        <li>Wprowadzenie i sprawdzenie zmian.</li><li>Dodanie zmian do poczekalni.</li>
+        <li>Utworzenie commita.</li><li>Wysłanie brancha i otwarcie Pull Request.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Tabela poleceń</h2>
+      <div class="table-scroll"><table class="command-table">
+        <caption>Podstawowe polecenia Git</caption>
+        <thead><tr><th>Polecenie</th><th>Znaczenie</th></tr></thead>
+        <tbody>
+          <tr><td><code>git clone URL</code></td><td>Klonuje zdalne repozytorium.</td></tr>
+          <tr><td><code>git status</code></td><td>Pokazuje stan katalogu roboczego.</td></tr>
+          <tr><td><code>git add .</code></td><td>Dodaje zmiany do poczekalni.</td></tr>
+          <tr><td><code>git commit -m "opis"</code></td><td>Zapisuje commit z opisem.</td></tr>
+          <tr><td><code>git push</code></td><td>Wysyła commity do repozytorium zdalnego.</td></tr>
+          <tr><td><code>git pull</code></td><td>Pobiera i integruje zmiany.</td></tr>
+          <tr><td><code>git fetch</code></td><td>Pobiera informacje o zmianach z remote.</td></tr>
+          <tr><td><code>git branch</code></td><td>Wyświetla lub zarządza branchami.</td></tr>
+          <tr><td><code>git switch nazwa</code></td><td>Przełącza na wskazany branch.</td></tr>
+          <tr><td><code>git log --oneline</code></td><td>Wyświetla skróconą historię commitów.</td></tr>
+        </tbody>
+      </table></div>
+      <p><a href="../docs/warp/git.md">Oryginalna notatka Markdown</a> · <a href="https://git-scm.com/doc">Oficjalna dokumentacja Git</a></p>
+    </section>
+  </main>
+  <footer><p>Materiały edukacyjne · Student IT Knowledge Base</p></footer>
+</body>
+</html>
